@@ -54,7 +54,7 @@ No picture. No coordinate guessing. The button's own text is the address.
 ## 30-second start
 
 ```sh
-git clone https://github.com/mobiuslabhq/adb-phone-cli
+git clone https://github.com/mobiuslab-ai/adb-phone-cli
 cd adb-phone-cli
 ./adb_phone_cli.py info      # model, Android, battery, RAM, storage, current app
 ./adb_phone_cli.py ui        # what's on screen, as text
@@ -69,7 +69,7 @@ with a USB-debugging-authorized phone. Nothing is installed on the phone.
 Paste this into Claude Code / Codex / your agent of choice:
 
 ```text
-Use adb-phone-cli (https://github.com/mobiuslabhq/adb-phone-cli) to control
+Use adb-phone-cli (https://github.com/mobiuslab-ai/adb-phone-cli) to control
 the Android phone. Never screenshot to find UI: run `adb_phone_cli.py ui`
 to read the screen as text, `tap-text <label>` / `tap-id <id>` to tap,
 `current` to see the foreground app, and `info` for device state.
@@ -137,19 +137,11 @@ Checked GitHub first, as one should:
 They assume adb runs on the same machine as the code. This one also works
 when adb lives behind SSH on another machine — and it's one file.
 
-## 한국어
-
-사진 찍어서 눈으로 보고 좌표 찍는 방식 대신, 폰 화면과 상태를 텍스트로
-뽑아서 글자 그대로 탭하는 CLI입니다. AI 에이전트가 폰을 조종할 때
-스크린샷 루프를 끊으라고 만들었습니다. 의존성 없고, 폰에 설치하는 것도
-없습니다. 데스크탑에 폰이 꽂혀 있고 에이전트는 다른 곳에서 돌아도
-SSH로 됩니다.
-
 ---
 
 <div align="center">
 
-Built by **뫼비우스랩 (MobiusLab)** — an AI agent studio.
+Built by **MobiusLab** — an AI agent studio.
 If this killed your screenshot loop, a ⭐ helps other agents find it.
 
 </div>
