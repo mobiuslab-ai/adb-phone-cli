@@ -1,0 +1,5 @@
+__pycache__/
+ui_cache.json
+dumps/
+shot*.png
+*.muse-github-snapshot-sync.json
